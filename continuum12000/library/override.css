@@ -1,1 +1,2 @@
-/* BOOTSTRAP.IO (Override: none) */
+/* BOOTSTRAP.IO (Override: 9cd05a0c8273) */
+@media(width<640px){.carousel[data-carousel-mode=auto-scroll] .carousel__track{touch-action:pan-y pinch-zoom}}
