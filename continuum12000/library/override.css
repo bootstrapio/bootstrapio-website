@@ -1,2 +1,2 @@
-/* BOOTSTRAP.IO (Override: 5eddd2f5121a) */
-.carousel[data-carousel-mode=auto-scroll] .carousel__track{touch-action:pan-y pinch-zoom}
+/* BOOTSTRAP.IO (Override: 98b25b2c203e) */
+.carousel[data-carousel-mode=auto-scroll] .carousel__track{touch-action:pan-y pinch-zoom}:root{--section-padding: max(calc(2 * var(--space)), calc(4 * var(--flow-space)))}.site-footer__block[data-brand-align=center] .site-footer__mark-image{width:auto;height:auto;max-width:min(100%,calc(8 * var(--space)));margin-inline:auto}@media(width<640px){.site-footer__main{gap:calc(1.5 * var(--space))}.site-footer__block[data-brand-align=center] .site-footer__mark{margin-block-end:var(--space)}}@media(width<480px){.site-footer__block[data-compact-columns=true] .site-footer__main{grid-template-columns:1fr;grid-template-areas:"mark" "visit" "contact"}}
