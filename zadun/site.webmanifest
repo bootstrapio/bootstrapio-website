@@ -8,12 +8,6 @@
   "theme_color": "#061E35",
   "icons": [
     {
-      "src": "library/logo-on-light.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any"
-    },
-    {
       "src": "library/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
