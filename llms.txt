@@ -1,20 +1,7 @@
 # Bootstrap
 
 ## Pages
-- [Luxury Web Development for Residential Brands | Bootstrap](https://bootstrap.io/): Bootstrap is a luxury web development studio creating custom websites and digital experiences for residential and real estate brands.
+- [Bootstrap](https://bootstrap.io/): Bootstrap is a luxury web development studio creating custom websites and digital experiences for residential and real estate brands.
 
 ## Page sections
-- [Extraordinary digital experiences.](https://bootstrap.io/#hero): We develop digital experiences for luxury residential and real estate brands.
-- [Exceptional living deserves exceptional digital presence.](https://bootstrap.io/#studio): Bootstrap is a luxury web development studio focused on residential and real estate brands. Our work brings together residential brand strategy, real estate website design, and custom web development.
-- [Developed to be experienced.](https://bootstrap.io/#work)
-- [Continuum Residences](https://bootstrap.io/#continuum-residences-miami): 2026
-- [Mondrian Hallandale Beach](https://bootstrap.io/#mondrian-hallandale-beach)
-- [St. Regis Sunny Isles Beach](https://bootstrap.io/#st-regis-sunny-isles-beach)
-- [Bart Reines](https://bootstrap.io/#bart-reines)
-- [Ritz-Carlton Residences](https://bootstrap.io/#ritz-carlton-residences)
-- [Nexo Residences](https://bootstrap.io/#nexo-residences)
-- [Monaco Yacht Club & Residences](https://bootstrap.io/#monaco-yacht-club-residences)
-- [Clear about the work.](https://bootstrap.io/#faq)
-  - [What does Bootstrap do?](https://bootstrap.io/#faq-item-1): Bootstrap is a luxury web development studio. We develop digital experiences for luxury residential and real estate brands, bringing together residential brand strategy, real estate website design, and custom web development.
-  - [Who does Bootstrap work with?](https://bootstrap.io/#faq-item-2): Bootstrap develops websites and digital experiences for luxury residential and real estate brands.
-  - [What work has Bootstrap developed?](https://bootstrap.io/#faq-item-3): Bootstrap has developed work in Miami for brands including Continuum, Mondrian, St. Regis, Ritz-Carlton, Nexo, and Monaco Yacht Club.
+- [Bootstrap](https://bootstrap.io/#brand)
